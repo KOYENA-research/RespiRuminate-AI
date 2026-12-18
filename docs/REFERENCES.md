@@ -1,0 +1,4 @@
+- Vandermeulen et al. (2016) – Calf cough monitoring.
+- Devi et al. (2021) – Buffalo calf vocalisation research.
+- Mach et al. (2026) – AI-based calf respiratory acoustic surveillance.
+- WHO – Childhood pneumonia and cough-sound diagnostic evidence.
